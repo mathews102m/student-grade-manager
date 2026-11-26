@@ -29,3 +29,8 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+
+# Generated packed files
+*.egg-info/
+build/
+dist/
